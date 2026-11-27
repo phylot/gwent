@@ -915,12 +915,12 @@ async function determineCardUnlock() {
       // Set global unlocked deck
       unlockedDeckFaction.value = 'undead'
       unlockedDeckCards.value = []
-      // Vampire card
-      unlockedDeckCards.value.push(JSON.parse(JSON.stringify(playerCardCollection.undead.deck[5])))
+      // Ghoul: Hagman card
+      unlockedDeckCards.value.push(JSON.parse(JSON.stringify(playerCardCollection.undead.deck[15])))
       // Werewolf card
-      unlockedDeckCards.value.push(JSON.parse(JSON.stringify(playerCardCollection.undead.deck[3])))
-      // Bat card
       unlockedDeckCards.value.push(JSON.parse(JSON.stringify(playerCardCollection.undead.deck[6])))
+      // Vampire card
+      unlockedDeckCards.value.push(JSON.parse(JSON.stringify(playerCardCollection.undead.deck[8])))
 
       showCardUnlockModal('undead')
     }
